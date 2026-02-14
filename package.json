@@ -1,0 +1,14 @@
+{
+  "name": "lwc-project",
+  "version": "1.0.0",
+  "description": "LWC component with tests",
+  "scripts": {
+    "test": "jest",
+    "test:watch": "jest --watch"
+  },
+  "devDependencies": {
+    "@lwc/jest-preset": "^4.0.0",
+    "@salesforce/sfdx-lwc-jest": "^4.0.0",
+    "jest": "^29.0.0"
+  }
+}

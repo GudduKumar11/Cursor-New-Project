@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Salesforce
+.sf/
+.localdevserver/
+sfdx-project.json.lock
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+*.log
+
+# Environment
+.env
+.env.local
